@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DOC 911 - Cosmic Gangsta Transmission</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap');
+        body {
+            font-family: 'Orbitron', monospace;
+            background: #000;
+            color: #00ffff;
+            margin: 0;
+        }
+        .header {
+            text-align: center;
+            padding: 20px;
+            background: #000;
+            border-bottom: 2px solid #00ffff;
+        }
+        .logo {
+            font-size: 3rem;
+            color: #ff0080;
+            text-shadow: 0 0 20px #ff0080;
+        }
+        .container {
+            padding: 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        .cd-section {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 20px;
+            margin: 30px 0;
+        }
+        .cd-section iframe {
+            max-width: 100%;
+            border: none;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(255, 0, 128, 0.5);
+            flex: 1 1 300px;
+            height: 315px;
+        }
+        .lyrics {
+            background: #111;
+            padding: 20px;
+            border: 2px solid #00ffff;
+            border-radius: 10px;
+            max-height: 400px;
+            overflow-y: auto;
+        }
+        .footer {
+            text-align: center;
+            padding: 20px;
+            border-top: 2px solid #00ffff;
+            margin-top: 30px;
+        }
+        .rapper-image {
+            display: block;
+            max-width: 300px;
+            margin: 30px auto;
+            border: 3px solid #ff0080;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(255, 0, 128, 0.5);
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <!-- 
+            Header Section
+            ----------------
+            Contains the main title and subtitle of the webpage.
+            - The main title "DOC 911" is styled as a logo with a distinctive font and color.
+            - The subtitle "Cosmic Gangsta Transmission" describes the theme of the page.
+            This section provides immediate branding and context for visitors.
+        -->
+        <h1 class="logo">DOC 911</h1>
+        <p>Cosmic Gangsta Transmission</p>
+    </header>
+    <main class="container">
+        <section class="cd-section">
+            <!-- 
+                YouTube Playlist Embed Section
+                -----------------------------
+                Replaces the previous DOC 911 CD image and description with an embedded YouTube playlist.
+                - Playlist ID: PLrYD4SJlktuIV7jyWayAUJR2j0EjgC8kK
+                - Responsive iframe with styling consistent with the site theme.
+            -->
+            <iframe 
+                src="https://www.youtube.com/embed/videoseries?list=PLrYD4SJlktuIV7jyWayAUJR2j0EjgC8kK" 
+                title="DOC 911 YouTube Playlist" 
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                allowfullscreen>
+            </iframe>
+        </section>
+
+        <!-- New section for the rapper mouse image -->
+        <section>
+            <img 
+                src="squeaky_G_famous_mouse_rapper_cinematic.jpg" 
+                alt="Squeaky G Famous Mouse Rapper" 
+                class="rapper-image" />
+        </section>
+
+        <section class="lyrics">
+            <h3>Lyrics Preview</h3>
+            <p><em>DOC 911, the signal's loud, the skies ignite,<br />
+            Circuits fry, AI high, no end in sight.<br />
+            DOC 911, watch stars explode, the future's bright,<br />
+            In chaos we unite—tonight's the fight!</em></p>
+        </section>
+        <section class="cd-section">
+            <img src="https://cdn.abacus.ai/images/18527e6b-3768-4b72-adc2-21d3c2dcea4b.png" alt="Visualizer" />
+            <img src="https://cdn.abacus.ai/images/4b8acfa6-fbc2-4822-bddf-d372c0266dd1.png" alt="AI Robot" />
+        </section>
+    </main>
+    <footer class="footer">
+        <!-- 
+            Footer Section
+            ----------------
+            Provides copyright and attribution information.
+            - Displays the copyright year and owner "DOC 911".
+            - Mentions the powering technology "Powered by AI".
+            - Reinforces the theme with "Cosmic Transmission Online".
+            This section appears at the bottom of the page for consistent branding.
+        -->
+        <p>&copy; 2025 DOC 911 | Powered by AI | Cosmic Transmission Online</p>
+    </footer>
+</body>
+</html>
